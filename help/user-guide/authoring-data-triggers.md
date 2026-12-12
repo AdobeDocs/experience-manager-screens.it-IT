@@ -67,7 +67,7 @@ Una volta completati i passaggi precedenti, sei pronto per abilitare il targetin
 
 ## Panoramica sull’authoring con Data Triggers {#author-targeting}
 
->[!VIDEO](https://video.tv.adobe.com/v/31921)
+>[!VIDEO](https://video.tv.adobe.com/v/3509815?captions=ita)
 
 ## Abilitazione del targeting in un canale AEM Screens {#enabling-targeting}
 
